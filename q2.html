@@ -1,1 +1,52 @@
-<!-- rewrite this document with the required content -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tim Berners-Lee</title>
+</head>
+
+<body>
+    <main>
+        <h1>Tim Berners-Lee</h1>
+
+        <a href="https://en.wikipedia.org/wiki/Tim_Berners-Lee">
+            <img src="tim.jpg"
+                 alt="Portrait of Tim Berners-Lee"
+                 width="250">
+        </a>
+
+        <h2>The World Wide Web</h2>
+
+        <p>Tim Berners-Lee invented the World Wide Web.</p>
+
+        <dl>
+            <dt>HTML</dt>
+            <dd>HyperText Markup Language, used to structure web pages.</dd>
+
+            <dt>HTTP</dt>
+            <dd>HyperText Transfer Protocol, used to transfer web resources.</dd>
+
+            <dt>URL</dt>
+            <dd>Uniform Resource Locator, used to identify resources on the web.</dd>
+        </dl>
+    </main>
+
+    <footer>
+        <p>&copy; <x-year></x-year> Kopy Nguyen</p>
+    </footer>
+
+    <script>
+        class CopyrightYear extends HTMLElement {
+            connectedCallback() {
+                this.innerHTML = new Date().getFullYear();
+            }
+        }
+
+        customElements.define("x-year", CopyrightYear);
+    </script>
+</body>
+
+</html>
